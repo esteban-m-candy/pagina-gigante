@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lo que pasa en Gigante</title>
+  <link rel="stylesheet" href="gigante.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Título -->
+    <h1>Lo que pasa en Gigante</h1>
+    <p class="descripcion">Espacio comunitario de información y participación.</p>
+
+    <!-- Formulario de publicación -->
+    <section class="formulario">
+      <h2>Publicar algo</h2>
+      <form>
+        <textarea placeholder="Escribe tu noticia, aviso o comentario..." required></textarea>
+        <input type="file" accept="image/,video/">
+        <button type="submit">Publicar</button>
+      </form>
+    </section>
+
+    <!-- Categorías -->
+    <section class="categorias">
+      <button data-cat="noticias">📰 Noticias locales</button>
+      <button data-cat="comunidad">🌱 Comunidad</button>
+      <button data-cat="eventos">🎉 Eventos</button>
+      <button data-cat="clasificados">🏪 Clasificados</button>
+    </section>
+
+    <!-- Muro de publicaciones -->
+    <section class="muro">
+      <h2>Últimas publicaciones</h2>
+
+      <!-- Ejemplo de publicación -->
+      <div class="post">
+        <p><strong>Ana María:</strong> Nueva feria de café este domingo en la plaza central ☕</p>
+        <div class="reacciones">
+          <span>👍 5</span>
+          <span>❤️ 3</span>
+          <span>😂 1</span>
+        </div>
+        <div class="comentarios">
+          <p><strong>Carlos:</strong> ¡Allá estaré! 🙌</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

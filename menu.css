@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: url('/ceiba.jpg') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.menu-container {
+  text-align: center;
+}
+
+.texto-cafe {
+  font-size: 3rem;
+  font-weight: bold;
+  background: url('ilustraciones/granos-cafe.jpg') no-repeat center;
+  background-size: cover;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 30px;
+}
+
+.menu a {
+  display: block;
+  font-size: 1.5rem;
+  margin: 15px 0;
+  text-decoration: none;
+  color: white;
+  transition: transform 0.2s, color 0.2s;
+}
+
+.menu a:hover {
+  transform: scale(1.1);
+  color: #f4c542;
+}
+/* Fondo general */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('/ceiba.jpg') no-repeat center center/cover;
+  font-family: Arial, sans-serif;
+}
+
+/* Caja del menú */
+.menu-container {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.4); /* Fondo semitransparente */
+  padding: 30px 50px;
+  border-radius: 15px;
+}
+
+/* Título */
+.texto-cafe {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: white;
+  text-shadow: 2px 2px 4px black;
+}
+
+/* Opciones */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.menu a {
+  font-size: 1.5rem;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: yellow;
+  transform: scale(1.1);
+}

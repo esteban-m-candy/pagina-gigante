@@ -1,0 +1,117 @@
+/* ====== ESTILOS GENERALES ====== */
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f2e7; /* tono café claro */
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  color: #4b2e1f; /* tono café */
+  margin-bottom: 20px;
+}
+
+/* ====== FORMULARIO ====== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+textarea {
+  resize: none;
+  height: 80px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+input[type="file"] {
+  border: none;
+  font-size: 14px;
+}
+
+button {
+  background: #6b4226; /* café oscuro */
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #52311b;
+}
+
+/* ====== CATEGORÍAS ====== */
+.categories {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.categories button {
+  background: #d9a679; /* tono cacao */
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.categories button:hover {
+  background: #b37449;
+}
+
+/* ====== PUBLICACIONES ====== */
+.post {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+  background: #fafafa;
+}
+
+.post img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+/* Reacciones */
+.reactions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.reactions span {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Comentarios */
+.comments {
+  margin-top: 10px;
+  padding-left: 10px;
+  border-left: 3px solid #ddd;
+  font-size: 14px;
+}
